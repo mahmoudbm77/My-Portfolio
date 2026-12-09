@@ -13,7 +13,7 @@ My Portfolio is a personal portfolio website showcasing my projects, skills, and
 
 ## How to Use
 
-1. open the live demo bellow
+1. open the live demo below
 2. Browse through the About, Skills, and Projects sections
 3. Use the Contact section to get in touch
 4. Fully static — no setup or server required
